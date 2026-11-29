@@ -1,0 +1,41 @@
+diff --git a/flake.lock b/flake.lock
+index ccef03f8..fba2492b 100644
+--- a/flake.lock
++++ b/flake.lock
+@@ -2,11 +2,11 @@
+   "nodes": {
+     "nixpkgs": {
+       "locked": {
+-        "lastModified": 1757967192,
+-        "narHash": "sha256-/aA9A/OBmnuOMgwfzdsXRusqzUpd8rQnQY8jtrHK+To=",
++        "lastModified": 1792506237,
++        "narHash": "sha256-Q/8KLB6jNfpaUN1HAedE/u/Et9feE/zYSsutBLKrCFk=",
+         "owner": "NixOS",
+         "repo": "nixpkgs",
+-        "rev": "0d7c15863b251a7a50265e57c1dca1a7add2e291",
++        "rev": "5adc50831c259f87faeb09ddf930d43597197473",
+         "type": "github"
+       },
+       "original": {
+diff --git a/flake.nix b/flake.nix
+index 6fe836c9..ab5da937 100644
+--- a/flake.nix
++++ b/flake.nix
+@@ -15,7 +15,7 @@
+     in
+     {
+       packages = forAllSystems (system: {
+-        default = pkgsForEach.${system}.callPackage ./nix/default.nix { };
++        default = pkgsForEach.${system}.python3Packages.callPackage ./nix/default.nix { };
+       });
+ 
+       devShells = forAllSystems (system: {
+@@ -23,7 +23,7 @@
+       });
+ 
+       overlays.default = final: _: {
+-        auto-cpufreq = final.callPackage ./nix/default.nix { };
++        auto-cpufreq = final.python3Packages.callPackage ./nix/default.nix { };
+       };
+ 
+       formatter = forAllSystems (system: pkgsForEach.${system}.nixfmt-tree);

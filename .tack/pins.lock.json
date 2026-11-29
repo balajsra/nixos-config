@@ -41,6 +41,32 @@
     "narHash": "sha256-ELFDT4hBow4fOmzMapWcqKnY5pXrfnrPHiNrfJaa6j0=",
     "lastModified": 1791097055,
     "public": true,
+    "patched": {
+      "path": "/nix/store/z2bmc84qpdxvi1pc2b0c1blywzglmv0q-source",
+      "narHash": "sha256-sL/c2LyAqVcLQMkHkNE8QTha9m4AcyXHUmWpxO/Jv2Q=",
+      "lastModified": 1791097055,
+      "patches": [
+        {
+          "source": "https://github.com/AdnanHodzic/auto-cpufreq/commit/8ba8a938dbdb1472b337454583560aeb0cefc772",
+          "url": "https://github.com/AdnanHodzic/auto-cpufreq/commit/8ba8a938dbdb1472b337454583560aeb0cefc772",
+          "file": "patches/auto-cpufreq/8ba8a938dbdb.patch",
+          "sha256": "5e84392b36eb0b19995901722698c7c0c19c632e27742c49b2b311d75d5435fb"
+        },
+        {
+          "source": "https://github.com/AdnanHodzic/auto-cpufreq/commit/6a7089eb84d45ee18407d5422f43122e40dcf4cf",
+          "url": "https://github.com/AdnanHodzic/auto-cpufreq/commit/6a7089eb84d45ee18407d5422f43122e40dcf4cf",
+          "file": "patches/auto-cpufreq/6a7089eb84d4.patch",
+          "sha256": "02a5d31e91f32c7e7880a83c962d17853d4bde853d1068a13f68d308ed49b24b"
+        },
+        {
+          "source": "https://github.com/AdnanHodzic/auto-cpufreq/commit/5a1683037a583785f802b5d039022127b9b154cd",
+          "url": "https://github.com/AdnanHodzic/auto-cpufreq/commit/5a1683037a583785f802b5d039022127b9b154cd",
+          "file": "patches/auto-cpufreq/5a1683037a58.patch",
+          "sha256": "284db473ee4b2925a1dc98e44e89efd36490e5529d850495662c347ff8dcd46a"
+        }
+      ],
+      "diff": "a983f75d94147d27c805f3bf6301199bb55ed88f1970f0547c5d810ed7fc75f9"
+    },
     "tag": "v3.2.0",
     "version": "3.2.0"
   },
@@ -249,9 +275,10 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "home-manager",
-    "rev": "54f903fdaaf5d5720ed36706fe75332af69eb793",
-    "narHash": "sha256-J1iQ1QMnkFwZFXnlPt2t3Qx7TsGjw08/0L3QMqNt+Wg=",
-    "lastModified": 1795748630
+    "rev": "5f5abf5eb8de62d954232f3797b5bf4505656b91",
+    "narHash": "sha256-Udjs2j0EkvK+qGXKHRIQwXWRgzNBIl4oXSUktuOzbmQ=",
+    "lastModified": 1795827905,
+    "public": true
   },
   "hytale-launcher": {
     "type": "github",
@@ -273,28 +300,30 @@
     "type": "github",
     "owner": "mangowm",
     "repo": "mango",
-    "rev": "9e8938671089a2053680bba968e9995e31dec2ac",
-    "narHash": "sha256-SoUPfCz8Cz5GPIPYiETaQktxwS6lZc+otu35ZCLubNY=",
-    "lastModified": 1795745474,
+    "rev": "e783a4396d1d0e237c705c2821c183ef353ac482",
+    "narHash": "sha256-Lgi4u/mBf+R2yvNsS9DICVHrOyRgmWHNh5CORDCyAIU=",
+    "lastModified": 1795949983,
     "public": true,
-    "tag": "0.19.3",
-    "version": "0.19.3"
+    "tag": "0.19.5",
+    "version": "0.19.5"
   },
   "multiverse": {
     "type": "github",
     "owner": "fzakaria",
     "repo": "nixpkgs-multiverse",
-    "rev": "aef007415062953fe09eb989570186c3f9c2d8b5",
-    "narHash": "sha256-lLXuXL4Us1X26gOSCV5S4dKT7KXsbzEVrNv0VNFrrIE=",
-    "lastModified": 1795624153
+    "rev": "9fc567f9c266f3bec4f567616acd945ce860daab",
+    "narHash": "sha256-w6olscQPBLW5nL0sSXRNcMiJIbDQlFOnduqfweLy58Y=",
+    "lastModified": 1795908769,
+    "public": true
   },
   "nixpkgs": {
     "type": "github",
     "owner": "nixos",
     "repo": "nixpkgs",
-    "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
-    "narHash": "sha256-f/VVvxf5RsQgWVhUtefoca5ktVg0DA2bnkMOcmSnozo=",
-    "lastModified": 1795234589
+    "rev": "78cc855faf4382e44b781c23bf9f456b924ef0e2",
+    "narHash": "sha256-lyvlcjA/bJySrgwKiEoIYFNkDJM6aOck6/9gGRm9He4=",
+    "lastModified": 1795761588,
+    "public": true
   },
   "sops-nix": {
     "type": "github",
@@ -308,9 +337,10 @@
     "type": "github",
     "owner": "manic-systems",
     "repo": "tack",
-    "rev": "673997981720feebb3870645932b6cfe6657db9f",
-    "narHash": "sha256-iRVnAKvQh5vC76QppovlxTklJf98EA+GYEY91loasy4=",
-    "lastModified": 1795748364
+    "rev": "056d382c19034d8f17035036da280d33b684319a",
+    "narHash": "sha256-/vlKLlNee7ZIw95mWvyNkEI7vtgykACFGlujcIGhn6o=",
+    "lastModified": 1795937355,
+    "public": true
   },
   "zen-browser": {
     "type": "github",

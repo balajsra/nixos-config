@@ -1,0 +1,236 @@
+diff --git a/flake.nix b/flake.nix
+index 9bb3abf1..6fe836c9 100644
+--- a/flake.nix
++++ b/flake.nix
+@@ -3,22 +3,31 @@
+     nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
+   };
+ 
+-  outputs = {nixpkgs, ...} @ inputs: let
+-    forAllSystems = nixpkgs.lib.genAttrs ["x86_64-linux" "i686-linux" "aarch64-linux"];
+-    pkgsForEach = nixpkgs.legacyPackages;
+-  in {
+-    packages = forAllSystems (system: {
+-      default = pkgsForEach.${system}.callPackage ./nix/default.nix {};
+-    });
++  outputs =
++    { nixpkgs, ... }@inputs:
++    let
++      forAllSystems = nixpkgs.lib.genAttrs [
++        "x86_64-linux"
++        "i686-linux"
++        "aarch64-linux"
++      ];
++      pkgsForEach = nixpkgs.legacyPackages;
++    in
++    {
++      packages = forAllSystems (system: {
++        default = pkgsForEach.${system}.callPackage ./nix/default.nix { };
++      });
+ 
+-    devShells = forAllSystems (system: {
+-      default = pkgsForEach.${system}.callPackage ./nix/shell.nix {};
+-    });
++      devShells = forAllSystems (system: {
++        default = pkgsForEach.${system}.callPackage ./nix/shell.nix { };
++      });
+ 
+-    overlays.default = final: _: {
+-      auto-cpufreq = final.callPackage ./nix/default.nix {};
+-    };
++      overlays.default = final: _: {
++        auto-cpufreq = final.callPackage ./nix/default.nix { };
++      };
+ 
+-    nixosModules.default = import ./nix/module.nix inputs;
+-  };
++      formatter = forAllSystems (system: pkgsForEach.${system}.nixfmt-tree);
++
++      nixosModules.default = import ./nix/module.nix inputs;
++    };
+ }
+diff --git a/nix/default.nix b/nix/default.nix
+index 5d85645d..e8439b77 100644
+--- a/nix/default.nix
++++ b/nix/default.nix
+@@ -1,34 +1,45 @@
+ {
+   lib,
+-  python3Packages,
++  buildPythonPackage,
++  poetry-core,
++  pygobject3,
++  click,
++  distro,
++  psutil,
++  setuptools,
++  poetry-dynamic-versioning,
++  pyinotify,
++  urwid,
++  pyasyncore,
++  requests,
+   pkgs,
+   fetchFromGitHub,
+   fetchPypi,
+ }:
+ let
+ 
+-  pyinotify = python3Packages.pyinotify.overrideAttrs (oldAttrs: {
++  pyinotifyPatched = pyinotify.overrideAttrs (oldAttrs: {
+     src = fetchFromGitHub {
+       owner = "shadeyg56";
+       repo = "pyinotify-3.12";
+       rev = "923cebec3a2a84c7e38c9e68171eb93f5d07ce5d";
+       hash = "sha256-714CximEK4YhIqDmvqJYOUGs39gvDkWGrkNrXwxT8iM=";
+     };
+-    patches = [];
++    patches = [ ];
+   });
+ 
+-  requests = python3Packages.requests.overrideAttrs (oldAttrs: rec {
++  requestsPatched = requests.overrideAttrs (oldAttrs: rec {
+     version = "2.32.4";
+     src = fetchPypi {
+       pname = "requests";
+       inherit version;
+       hash = "sha256-J9AxZoLIopg00yZIIAJLYqNpQgg9Usry8UwFkTNtNCI=";
+     };
+-    patches = [];
++    patches = [ ];
+   });
+ 
+ in
+-python3Packages.buildPythonPackage rec {
++buildPythonPackage rec {
+   # use pyproject.toml instead of setup.py
+   format = "pyproject";
+ 
+@@ -39,16 +50,34 @@ python3Packages.buildPythonPackage rec {
+   POETRY_DYNAMIC_VERSIONING_BYPASS = version;
+   src = ../.;
+ 
+-  nativeBuildInputs = with pkgs; [wrapGAppsHook3 gobject-introspection];
++  nativeBuildInputs = with pkgs; [
++    wrapGAppsHook3
++    gobject-introspection
++  ];
+ 
+-  buildInputs = with pkgs; [gtk3 python3Packages.poetry-core];
++  buildInputs = [
++    pkgs.gtk3
++    poetry-core
++  ];
+ 
+-  propagatedBuildInputs = with python3Packages; [requests pygobject3 click distro psutil setuptools poetry-dynamic-versioning pyinotify urwid pyasyncore pkgs.getent
+-    pkgs.kmod pkgs.dmidecode 
++  propagatedBuildInputs = [
++    requestsPatched
++    pygobject3
++    click
++    distro
++    psutil
++    setuptools
++    poetry-dynamic-versioning
++    pyinotifyPatched
++    urwid
++    pyasyncore
++    pkgs.getent
++    pkgs.kmod
++    pkgs.dmidecode
+   ];
+ 
+   doCheck = false;
+-  pythonImportsCheck = ["auto_cpufreq"];
++  pythonImportsCheck = [ "auto_cpufreq" ];
+ 
+   patches = [
+     # patch to prevent script copying and to disable install
+@@ -91,7 +120,7 @@ python3Packages.buildPythonPackage rec {
+     description = "Automatic CPU speed & power optimizer for Linux";
+     license = lib.licenses.gpl3Plus;
+     platforms = lib.platforms.linux;
+-    maintainers = with lib.maintainers; [Technical27];
++    maintainers = with lib.maintainers; [ Technical27 ];
+     mainProgram = "auto-cpufreq";
+   };
+ }
+diff --git a/nix/module.nix b/nix/module.nix
+index 63543caa..a32a859e 100644
+--- a/nix/module.nix
++++ b/nix/module.nix
+@@ -1,4 +1,5 @@
+-inputs: {
++inputs:
++{
+   config,
+   lib,
+   pkgs,
+@@ -15,8 +16,9 @@ let
+   inherit (lib.modules) mkIf mkForce;
+   inherit (lib.options) mkOption mkEnableOption;
+ 
+-  format = pkgs.formats.ini {};
+-in {
++  format = pkgs.formats.ini { };
++in
++{
+   options.programs.auto-cpufreq = {
+     enable = mkEnableOption "Automatic CPU speed & power optimizer for Linux";
+ 
+@@ -28,8 +30,8 @@ in {
+         [example configuration file]: https://github.com/AdnanHodzic/auto-cpufreq/blob/master/auto-cpufreq.conf-example
+       '';
+ 
+-      default = {};
+-      type = types.submodule {freeformType = format.type;};
++      default = { };
++      type = types.submodule { freeformType = format.type; };
+     };
+   };
+ 
+@@ -37,10 +39,14 @@ in {
+     environment.systemPackages = [ defaultPackage ];
+ 
+     systemd = {
+-      packages =  [ defaultPackage ];
++      packages = [ defaultPackage ];
+       services.auto-cpufreq = {
+         wantedBy = [ "multi-user.target" ];
+-        path = with pkgs; [ bash coreutils gawk ];
++        path = with pkgs; [
++          bash
++          coreutils
++          gawk
++        ];
+         overrideStrategy = "asDropin";
+ 
+         serviceConfig.WorkingDirectory = "";
+diff --git a/nix/shell.nix b/nix/shell.nix
+index ea28e1b8..5e8fa55f 100644
+--- a/nix/shell.nix
++++ b/nix/shell.nix
+@@ -2,14 +2,14 @@
+   python3Packages,
+   pkgs,
+   ...
+-}: let
+-  mainPkg = python3Packages.callPackage ./default.nix {};
++}:
++let
++  mainPkg = python3Packages.callPackage ./default.nix { };
+ in
+-  mainPkg.overrideAttrs (oa: {
+-    nativeBuildInputs =
+-      [
+-        python3Packages.pip
+-        pkgs.poetry
+-      ]
+-      ++ (oa.nativeBuildInputs or []);
+-  })
++mainPkg.overrideAttrs (oa: {
++  nativeBuildInputs = [
++    python3Packages.pip
++    pkgs.poetry
++  ]
++  ++ (oa.nativeBuildInputs or [ ]);
++})

@@ -79,6 +79,11 @@ group = "nix-config"
 url = "gh:AdnanHodzic/auto-cpufreq"
 tag = "v{version}"
 group = "applications"
+patches = [
+    "https://github.com/AdnanHodzic/auto-cpufreq/commit/8ba8a938dbdb1472b337454583560aeb0cefc772",
+    "https://github.com/AdnanHodzic/auto-cpufreq/commit/6a7089eb84d45ee18407d5422f43122e40dcf4cf",
+    "https://github.com/AdnanHodzic/auto-cpufreq/commit/5a1683037a583785f802b5d039022127b9b154cd",
+]
 
 # File Manager for Dux Shell
 [inputs.dux-files]
