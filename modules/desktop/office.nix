@@ -9,16 +9,17 @@
 
   flake.homeModules.office = {
     imports = [
-      self.homeModules.obsidian
+      self.homeModules.drawy
+      self.homeModules.freecad
       self.homeModules.gnucash
+      self.homeModules.libreoffice
+      self.homeModules.obsidian
+      self.homeModules.okular
+      self.homeModules.orca-slicer
       self.homeModules.qalculate
+      self.homeModules.sweethome3d
       self.homeModules.thunderbird
       self.homeModules.zathura
-      self.homeModules.okular
-      self.homeModules.libreoffice
-      self.homeModules.sweethome3d
-      self.homeModules.drawy
-      self.homeModules.orca-slicer
     ];
   };
 
@@ -206,6 +207,21 @@
       config = lib.mkIf (osConfig.features.office.orca-slicer.enable) {
         home.packages = with pkgs; [
           orca-slicer
+        ];
+      };
+    };
+
+  flake.homeModules.freecad =
+    {
+      pkgs,
+      osConfig,
+      lib,
+      ...
+    }:
+    {
+      config = lib.mkIf (osConfig.features.office.freecad.enable) {
+        home.packages = with pkgs; [
+          freecad
         ];
       };
     };

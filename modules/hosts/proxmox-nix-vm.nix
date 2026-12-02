@@ -71,16 +71,17 @@ in
             };
 
             office = {
+              drawy.enable = false;
+              freecad.enable = false;
               gnucash.enable = false;
-              orca-slicer.enable = false;
+              libreoffice.enable = false;
               obsidian.enable = false;
+              okular.enable = false;
+              orca-slicer.enable = false;
               qalculate.enable = false;
+              sweethome3d.enable = false;
               thunderbird.enable = false;
               zathura.enable = false;
-              okular.enable = false;
-              libreoffice.enable = false;
-              sweethome3d.enable = false;
-              drawy.enable = false;
             };
 
             networking = {

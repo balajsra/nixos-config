@@ -119,16 +119,17 @@
         };
 
         office = {
+          drawy.enable = lib.mkEnableOption "Enable Drawy Infinite Whiteboard";
+          freecad.enable = lib.mkEnableOption "Enable FreeCAD";
           gnucash.enable = lib.mkEnableOption "Enable GNUCash";
-          orca-slicer.enable = lib.mkEnableOption "Enable Orca Slicer";
+          libreoffice.enable = lib.mkEnableOption "Enable Libre Office";
           obsidian.enable = lib.mkEnableOption "Enable Obsidian";
+          okular.enable = lib.mkEnableOption "Enable Okular";
+          orca-slicer.enable = lib.mkEnableOption "Enable Orca Slicer";
           qalculate.enable = lib.mkEnableOption "Enable Qalculate";
+          sweethome3d.enable = lib.mkEnableOption "Enable SweetHome3D";
           thunderbird.enable = lib.mkEnableOption "Enable Thunderbird";
           zathura.enable = lib.mkEnableOption "Enable Zathura";
-          okular.enable = lib.mkEnableOption "Enable Okular";
-          libreoffice.enable = lib.mkEnableOption "Enable Libre Office";
-          sweethome3d.enable = lib.mkEnableOption "Enable SweetHome3D";
-          drawy.enable = lib.mkEnableOption "Enable Drawy Infinite Whiteboard";
         };
 
         networking = {
