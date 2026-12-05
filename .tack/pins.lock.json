@@ -1,5 +1,6 @@
 {
   "$declared": {
+    "alass": "github:kaegi/alass",
     "auto-cpufreq": "github:AdnanHodzic/auto-cpufreq",
     "disko": "github:nix-community/disko",
     "dracula-beeper-theme": "github:dracula/beeper",
@@ -32,6 +33,19 @@
     "sops-nix": "github:mic92/sops-nix",
     "tack": "github:manic-systems/tack",
     "zen-browser": "github:youwen5/zen-browser-flake"
+  },
+  "alass": {
+    "type": "github",
+    "owner": "kaegi",
+    "repo": "alass",
+    "rev": "874f02d9577182752a0f969b6d6b98fd65bdf1fc",
+    "narHash": "sha256-fi4kpJEaD9v6wWl6fRfMP5myL8c9mNyxxtS/0IhWzM8=",
+    "lastModified": 1618151993,
+    "archive": {
+      "hash": "sha256-cnNy8RvRYNblwHoXK/BXoJcjCxIqVJl0I4z7EJvqg5w=",
+      "outHash": "sha256-0FzVh4UDJCQyfU1FuIC4YeMFtDTlUvu9nFRKHOR4B1k="
+    },
+    "public": true
   },
   "auto-cpufreq": {
     "type": "github",
@@ -277,9 +291,9 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "home-manager",
-    "rev": "d1cf0f656eb69a0d2806b8ca8c58eeaabb71de7c",
-    "narHash": "sha256-glxniXYcE4w6t5i0SSfl2iRT1iNcT6n4J52KEZayFDA=",
-    "lastModified": 1796401240,
+    "rev": "40c962e04f1b4b9cc9d3c2cbffd353671569e064",
+    "narHash": "sha256-VjVgiw06w0p7noFCoSdJb61D+RtM8mHN+z3WCBzjlGA=",
+    "lastModified": 1796442876,
     "public": true
   },
   "hytale-launcher": {
@@ -303,20 +317,20 @@
     "type": "github",
     "owner": "mangowm",
     "repo": "mango",
-    "rev": "7489df105e834e80b5a58d3bb90b86ac39d0236d",
-    "narHash": "sha256-GQWfHsnirP4n8zxer7shXqH7TLmS8Qw9mkO71gCFxTE=",
-    "lastModified": 1796203048,
+    "rev": "7207078161e63b3c8d626a6d16ff8fa9fb6a178a",
+    "narHash": "sha256-Uk7jp36h36A8taQP/JBKRmSCKubO/ToYlY0ei037OzM=",
+    "lastModified": 1796439265,
     "public": true,
-    "tag": "0.19.9",
-    "version": "0.19.9"
+    "tag": "0.19.10",
+    "version": "0.19.10"
   },
   "multiverse": {
     "type": "github",
     "owner": "fzakaria",
     "repo": "nixpkgs-multiverse",
-    "rev": "93e8c9194b492ad752de92f9f32fc364e051db65",
-    "narHash": "sha256-KeWjz830XYrX5y/p2mGfqN2ntgPzhizi7FDpKh9RFGs=",
-    "lastModified": 1796363139,
+    "rev": "d768680cbac0a7d2b975b118f92c84405daf6297",
+    "narHash": "sha256-0mWV5QVVdLoPOOl2ht9EWb88iXlTUFHM498M0xMV988=",
+    "lastModified": 1796479341,
     "public": true
   },
   "nixpkgs": {
@@ -350,9 +364,9 @@
     "type": "github",
     "owner": "youwen5",
     "repo": "zen-browser-flake",
-    "rev": "d977f6f84ea96047a42ec6d9371725b401dfe856",
-    "narHash": "sha256-6UScNUdrmCbWPHxJwKEn1/WqkbwHlRTWxAjHaEs4EnY=",
-    "lastModified": 1796050398,
+    "rev": "93016ca038d9ff498bb91bea4eb4325dd595b974",
+    "narHash": "sha256-G2gttQRZUK4T3C/25BCwo/Iu11OWDW0SKyQqr8CyLvQ=",
+    "lastModified": 1796475295,
     "public": true
   }
 }

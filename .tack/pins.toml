@@ -74,6 +74,12 @@ group = "nix-config"
 ################
 # Applications #
 ################
+# Automatic Language-Agnostic Subtitle Synchronization
+[inputs.alass]
+url = "gh:kaegi/alass"
+type = "fetch"
+group = "applications"
+
 # Automatic CPU Speed & Power Optimizer
 [inputs.auto-cpufreq]
 url = "gh:AdnanHodzic/auto-cpufreq"

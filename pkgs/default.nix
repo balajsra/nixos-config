@@ -1,4 +1,8 @@
 inputs: final: prev: {
+  alass = final.callPackage ./alass.nix {
+    src = inputs.alass;
+  };
+
   dracula-gtk-theme = final.callPackage ./dracula-gtk-theme.nix {
     src = inputs.dracula-gtk-theme;
   };

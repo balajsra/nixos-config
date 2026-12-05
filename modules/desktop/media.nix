@@ -56,6 +56,7 @@
           ffmpeg
           jellyfin-desktop
           aegisub
+          alass
           kdePackages.kdenlive
         ];
 
