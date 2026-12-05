@@ -1,11 +1,7 @@
 inputs: final: prev: {
-  alass = final.callPackage ./alass.nix {
-    src = inputs.alass;
-  };
+  alass = final.callPackage ./alass.nix { src = inputs.alass; };
 
-  dracula-gtk-theme = final.callPackage ./dracula-gtk-theme.nix {
-    src = inputs.dracula-gtk-theme;
-  };
+  dracula-gtk-theme = final.callPackage ./dracula-gtk-theme.nix { src = inputs.dracula-gtk-theme; };
 
   fallout-grub-theme = final.callPackage ./fallout-grub-theme.nix {
     src = inputs.fallout-grub-theme;
@@ -13,6 +9,10 @@ inputs: final: prev: {
 
   fallout-plymouth-theme = final.callPackage ./fallout-plymouth-theme.nix {
     src = inputs.fallout-plymouth-theme;
+  };
+
+  subtitleedit = final.callPackage ./subtitleedit.nix {
+    src = inputs.subtitleedit;
   };
 
   vimPlugins = prev.vimPlugins // {

@@ -118,7 +118,7 @@ decrypt-secrets :
 
 # Update all or some tack pins (names or groups)
 pins-update *pins:
-    tack update {{ pins }}
+    tack update --accept {{ pins }}
 
 # Report pins with newer upstream revisions
 pins-look *pins:

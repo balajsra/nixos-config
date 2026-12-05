@@ -102,6 +102,13 @@ group = "applications"
 url = "gh:JPyke3/hytale-launcher-nix"
 group = "applications"
 
+# Subtitle Editor
+[inputs.subtitleedit]
+url = "https://github.com/SubtitleEdit/subtitleedit/releases/latest/download/SubtitleEdit-Linux-x64.tar.gz"
+type = "fixed"
+unpack = "file"
+group = "applications"
+
 # Zen Browser
 [inputs.zen-browser]
 url = "gh:youwen5/zen-browser-flake"

@@ -57,6 +57,7 @@
           jellyfin-desktop
           aegisub
           alass
+          subtitleedit
           kdePackages.kdenlive
         ];
 

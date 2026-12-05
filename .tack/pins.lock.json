@@ -31,6 +31,7 @@
     "multiverse": "github:fzakaria/nixpkgs-multiverse",
     "nixpkgs": "github:nixos/nixpkgs/nixos-unstable",
     "sops-nix": "github:mic92/sops-nix",
+    "subtitleedit": "https://github.com/SubtitleEdit/subtitleedit/releases/latest/download/SubtitleEdit-Linux-x64.tar.gz",
     "tack": "github:manic-systems/tack",
     "zen-browser": "github:youwen5/zen-browser-flake"
   },
@@ -350,6 +351,12 @@
     "narHash": "sha256-iTiR9jR4eQz71CPCpaVSbSRzKqRfwcEDDriQ+GNHLio=",
     "lastModified": 1796303628,
     "public": true
+  },
+  "subtitleedit": {
+    "type": "fixed",
+    "url": "https://github.com/SubtitleEdit/subtitleedit/releases/latest/download/SubtitleEdit-Linux-x64.tar.gz",
+    "sha256": "sha256-5B7WzIs9iyymn9xtVzMgkA8FVaHqXSdn1uzEc1OWdUg=",
+    "unpack": "file"
   },
   "tack": {
     "type": "github",
