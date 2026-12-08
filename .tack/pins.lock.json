@@ -89,9 +89,9 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "disko",
-    "rev": "b4b178f363e2e301a6137d734414b1c0182690aa",
-    "narHash": "sha256-D95UsazXHYGv3cCKoiKAdkWttY+IewbtrCy1IB/b7rQ=",
-    "lastModified": 1796026689,
+    "rev": "4c5311618475463ea759d4a6f8db95e135e665e4",
+    "narHash": "sha256-EyuYIgWgkbFl8xgHlIFr/5bZLhodge8AYVWKnc/bGm8=",
+    "lastModified": 1796676218,
     "public": true
   },
   "dracula-beeper-theme": {
@@ -292,9 +292,9 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "home-manager",
-    "rev": "f06f91ad43ac40f9919a32d671feff3777260870",
-    "narHash": "sha256-qbubcicmDsxsUVthUv5WFdfAdWdFfyQmlPjSkFQ4MZs=",
-    "lastModified": 1796531898,
+    "rev": "b477e688fdb29844e805cc87dd2417875fbdb853",
+    "narHash": "sha256-oTnQZxyHhr3Gi29Qv6jkeM8pAI1H3qezzf3M7te2+pQ=",
+    "lastModified": 1796619730,
     "public": true
   },
   "hytale-launcher": {
@@ -318,20 +318,20 @@
     "type": "github",
     "owner": "mangowm",
     "repo": "mango",
-    "rev": "b6b19241a0821e63fad47ba2d20cb24fa6da942b",
-    "narHash": "sha256-Y+xL1mD/sYrJlffYcdZeRAil5ZbonlYRYyn0S6ZEwr0=",
-    "lastModified": 1796515469,
+    "rev": "e99186501cbace95433b0a451f228c5d63d1c008",
+    "narHash": "sha256-6wzDSndFkXiWVO0uhxWsSifG1ad3yyNLxVx7rcqdyKA=",
+    "lastModified": 1796639423,
     "public": true,
-    "tag": "0.19.11",
-    "version": "0.19.11"
+    "tag": "0.19.12",
+    "version": "0.19.12"
   },
   "multiverse": {
     "type": "github",
     "owner": "fzakaria",
     "repo": "nixpkgs-multiverse",
-    "rev": "d768680cbac0a7d2b975b118f92c84405daf6297",
-    "narHash": "sha256-0mWV5QVVdLoPOOl2ht9EWb88iXlTUFHM498M0xMV988=",
-    "lastModified": 1796479341,
+    "rev": "d945039c266008275528dc6701c0504829a01012",
+    "narHash": "sha256-ku0sYDZiWUbBKHxcdnWIpNq/jNcfvN7pzxcESYEPp6c=",
+    "lastModified": 1796612476,
     "public": true
   },
   "nixpkgs": {
@@ -347,9 +347,9 @@
     "type": "github",
     "owner": "mic92",
     "repo": "sops-nix",
-    "rev": "d797e27c9d03344ffafabb8552549441517b04df",
-    "narHash": "sha256-iTiR9jR4eQz71CPCpaVSbSRzKqRfwcEDDriQ+GNHLio=",
-    "lastModified": 1796303628,
+    "rev": "c60841d57ffe90c58b845298e873b63cca15afdd",
+    "narHash": "sha256-FvrkC+tXHYwaAMUzBfKDwbQIvxBHfwhRmUEOt8Tr8gc=",
+    "lastModified": 1796436265,
     "public": true
   },
   "subtitleedit": {
@@ -362,9 +362,9 @@
     "type": "github",
     "owner": "manic-systems",
     "repo": "tack",
-    "rev": "c13fa67a332494eb085c39b284a0766383fd6064",
-    "narHash": "sha256-b4cnnIxID/tmXyRJsAecDzMNky9jHiXsN7rNgAJ8Vg0=",
-    "lastModified": 1796270030,
+    "rev": "ddeb38a19587b5054a16ded40305b8984896ba2b",
+    "narHash": "sha256-iadHF9f6yQJQZpzGoK+1jls+yaGDZ/Ob6rpDVsbbH7c=",
+    "lastModified": 1796673811,
     "public": true
   },
   "zen-browser": {
