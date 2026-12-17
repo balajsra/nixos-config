@@ -89,9 +89,9 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "disko",
-    "rev": "6a4d8dfe4ae5803b9a16c7312cd37376afe2cdcb",
-    "narHash": "sha256-JmALrym7jFLg1smW4prFfy1QQRjbe61HKHvqlVOuNlk=",
-    "lastModified": 1797255597,
+    "rev": "a4a30114d91417e1cb2e211418eb8a952cbfd760",
+    "narHash": "sha256-VIwO+hqaTPucB9gInsZNw3VCpLr+irPc+nq6IVZhpAc=",
+    "lastModified": 1797487853,
     "public": true
   },
   "dracula-beeper-theme": {
@@ -215,45 +215,45 @@
     "type": "github",
     "owner": "duxlabs-dev",
     "repo": "dux-files",
-    "rev": "994e99772f78e52dc4b8cb9b947c95159252be10",
-    "narHash": "sha256-QvzIP92EzO2d+1soAE2rZna+wmirZUfYdT+DPuWKF5k=",
-    "lastModified": 1794152728,
+    "rev": "bc76c60ffb64d74d1a125a2dbd43faedc472917c",
+    "narHash": "sha256-suQwtuDtbSCCQu9M8if9W16Lq03SsrNrvqIFZf8vHH8=",
+    "lastModified": 1797534667,
     "public": true,
-    "tag": "v2.1.2",
-    "version": "2.1.2"
+    "tag": "v2.2.0",
+    "version": "2.2.0"
   },
   "dux-greeter": {
     "type": "github",
     "owner": "duxlabs-dev",
     "repo": "dux-greeter",
-    "rev": "c1e6a0352d56a4ef169edffedf04361d0b9d0550",
-    "narHash": "sha256-utF7VJ+2Pnv0TjCBHxg9RJl+G6T7tX6L8MkAPo/JFZs=",
-    "lastModified": 1794152731,
+    "rev": "63c93bb9148534ec6d99738374c5fad318ecaca9",
+    "narHash": "sha256-4lI3sBcFJ8l2q1mIKyHadlumZuAmwpSbg1RlOr4hcMw=",
+    "lastModified": 1797534669,
     "public": true,
-    "tag": "v2.1.2",
-    "version": "2.1.2"
+    "tag": "v2.2.0",
+    "version": "2.2.0"
   },
   "dux-search": {
     "type": "github",
     "owner": "duxlabs-dev",
     "repo": "dux-search",
-    "rev": "c6be234e35eec5f9c867fd7588ce793e1d5dc03b",
-    "narHash": "sha256-/zbzTMX+LW5tUin2BkflxNx80I/dXywlr0b0j5xEtMk=",
-    "lastModified": 1793984466,
+    "rev": "95019ada2fe13977b53ff41078a941b722369c54",
+    "narHash": "sha256-T5lT4oU2JyAGzxCL1VsHUql5kA5u4QCR2gGGRxacIfQ=",
+    "lastModified": 1797534668,
     "public": true,
-    "tag": "v2.1.1",
-    "version": "2.1.1"
+    "tag": "v2.2.0",
+    "version": "2.2.0"
   },
   "dux-shell": {
     "type": "github",
     "owner": "duxlabs-dev",
     "repo": "dux-shell",
-    "rev": "43255a46ea01e9d0de1fe8ce9897c0d71566b2a8",
-    "narHash": "sha256-D8Ps69xp345EKBDqgznn5kDeb2UEOtNX5+wChMKGBDo=",
-    "lastModified": 1794152448,
+    "rev": "83d492c64041e891cecec09d661da70e71d00f93",
+    "narHash": "sha256-vHWpgtvhaxzwcLhjJ9/ZbW0zItfP4W5VfXVxheklPmw=",
+    "lastModified": 1797534298,
     "public": true,
-    "tag": "v2.1.2",
-    "version": "2.1.2"
+    "tag": "v2.2.0",
+    "version": "2.2.0"
   },
   "eza-themes": {
     "type": "github",
@@ -301,9 +301,9 @@
     "type": "github",
     "owner": "JPyke3",
     "repo": "hytale-launcher-nix",
-    "rev": "cd4dc140229bc662998ef262516ea0321b60dee2",
-    "narHash": "sha256-/sKAYDqcl2aZNMighA5NyrNIohHAqWZ/ihkHdG9zF2U=",
-    "lastModified": 1796342768,
+    "rev": "8d2376d0e29d8bf247b7c9f01ef6fee034b095c8",
+    "narHash": "sha256-nSf4V1TMETmsq51mHFYosUcd4kkznGbP8/kghSLsmmM=",
+    "lastModified": 1797530525,
     "public": true
   },
   "import-tree": {
@@ -318,52 +318,29 @@
     "type": "github",
     "owner": "mangowm",
     "repo": "mango",
-    "rev": "ccafa37fca9b18c68cfb171bf38df494afc5a6b3",
-    "narHash": "sha256-OAtYiGnkoeh5TUu0K72sQtW4rG5g+HW81FHzBkvfcgE=",
-    "lastModified": 1797395263,
+    "rev": "4db4d714e1cdf0f6e1dbe5852b7ce045c9fceb9d",
+    "narHash": "sha256-65iNidFjwpyxrh/kAY8yjySWYyVX55TDijlL27MXCCc=",
+    "lastModified": 1797504071,
     "public": true,
-    "tag": "0.19.16",
-    "version": "0.19.16"
+    "tag": "0.19.17",
+    "version": "0.19.17"
   },
   "multiverse": {
     "type": "github",
     "owner": "fzakaria",
     "repo": "nixpkgs-multiverse",
-    "rev": "4fe4b9438fc4afb391da271d2e176473f7cdd6b0",
-    "narHash": "sha256-jPLLaTLS2a8hV4+znPbGB3gMKN9BMRwXZLij44pUN/I=",
-    "lastModified": 1797444415,
+    "rev": "ba495876dd0686645ed172d62408bb05faedd25c",
+    "narHash": "sha256-mTWWafahonjjNDwCplWaGFwom2ArEvsf6ygS6ypK5Xg=",
+    "lastModified": 1797544251,
     "public": true
   },
   "nixpkgs": {
     "type": "github",
     "owner": "nixos",
     "repo": "nixpkgs",
-    "rev": "0e38b80e89954d74990f056730ca713b6d95cdd6",
-    "narHash": "sha256-9v7b6pvlx1WyNgmmyRbquy/NZUev21epOQBK3x6jFUM=",
-    "lastModified": 1797333387,
-    "public": true,
-    "patched": {
-      "path": "/nix/store/9x67g557clrdiq71949hxgqmcl3lpbpv-source",
-      "narHash": "sha256-xUmO83/M9+zkeRaoEux/DJXx3YTHqg2aFKceli0fJvE=",
-      "lastModified": 1797333387,
-      "patches": [
-        {
-          "source": "https://github.com/NixOS/nixpkgs/pull/603194",
-          "url": "https://github.com/NixOS/nixpkgs/pull/603194",
-          "file": "patches/nixpkgs/pr-603194.patch",
-          "sha256": "227856815ad976c785c4bb3196cc294757fb844652d5bf7a65ae91e0e7d39951",
-          "head": "2b3ceb1f11712488753f8266989e273b0cf7fb44"
-        },
-        {
-          "source": "https://github.com/NixOS/nixpkgs/pull/599542",
-          "url": "https://github.com/NixOS/nixpkgs/pull/599542",
-          "file": "patches/nixpkgs/pr-599542.patch",
-          "sha256": "03ef932d90067efa4e02a1e9350e187a7d84c6dbbaae303181632dbfa9132b8b",
-          "head": "9d71eb56ed9ae17fc99553a799b2b7fd0ba8f231"
-        }
-      ],
-      "diff": "a9e980706c5f6c64c0d0f1f6a6c3ecbd1b74465ef55f7cc81e3eb2726ab9b450"
-    }
+    "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
+    "lastModified": 1797460341
   },
   "sops-nix": {
     "type": "github",
