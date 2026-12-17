@@ -286,6 +286,11 @@
               };
               "editor.wordWrap" = "on";
 
+              #####################
+              # Multi Diff Editor #
+              #####################
+              "multiDiffEditor.experimental.variant" = "cards";
+
               ############
               # Explorer #
               ############
