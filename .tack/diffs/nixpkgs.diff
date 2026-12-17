@@ -1,0 +1,63 @@
+diff --git a/pkgs/by-name/ch/chiaki/package.nix b/pkgs/by-name/ch/chiaki/package.nix
+--- a/pkgs/by-name/ch/chiaki/package.nix
++++ b/pkgs/by-name/ch/chiaki/package.nix
+@@ -24,6 +24,12 @@
+     hash = "sha256-GYhbq3QCyykMu5K1ITJ+XqNU593Gn3eBTM9coKmh/Vk=";
+   };
+ 
++  # Run nanopb's wrapped generator directly: it brings its own Python
++  postPatch = ''
++    substituteInPlace lib/protobuf/CMakeLists.txt \
++      --replace-fail '"''${Python_EXECUTABLE}" "''${NANOPB_GENERATOR_PY}"' '"''${NANOPB_GENERATOR_PY}"'
++  '';
++
+   nativeBuildInputs = [
+     cmake
+     pkg-config
+@@ -47,6 +53,10 @@
+     libsForQt5.qtmacextras
+   ];
+ 
++  cmakeFlags = [
++    (lib.cmakeBool "CHIAKI_USE_SYSTEM_NANOPB" true)
++  ];
++
+   doCheck = true;
+ 
+   installCheckPhase = "$out/bin/chiaki --help";
+diff --git a/pkgs/by-name/ch/chiaki-ng/package.nix b/pkgs/by-name/ch/chiaki-ng/package.nix
+--- a/pkgs/by-name/ch/chiaki-ng/package.nix
++++ b/pkgs/by-name/ch/chiaki-ng/package.nix
+@@ -41,6 +41,12 @@
+     fetchSubmodules = true;
+   };
+ 
++  # Run nanopb's wrapped generator directly: it brings its own Python
++  postPatch = ''
++    substituteInPlace lib/protobuf/CMakeLists.txt \
++      --replace-fail '"''${PYTHON_EXECUTABLE}" "''${NANOPB_GENERATOR_PY}"' '"''${NANOPB_GENERATOR_PY}"'
++  '';
++
+   nativeBuildInputs = [
+     cmake
+     pkg-config
+@@ -86,6 +92,7 @@
+   cmakeFlags = [
+     "-Wno-dev"
+     (lib.cmakeFeature "CHIAKI_USE_SYSTEM_CURL" "true")
++    (lib.cmakeBool "CHIAKI_USE_SYSTEM_NANOPB" true)
+   ];
+ 
+   qtWrapperArgs = [
+diff --git a/pkgs/development/libraries/qtutilities/default.nix b/pkgs/development/libraries/qtutilities/default.nix
+--- a/pkgs/development/libraries/qtutilities/default.nix
++++ b/pkgs/development/libraries/qtutilities/default.nix
+@@ -27,7 +27,7 @@
+     (fetchpatch {
+       name = "fix-quick-controls-style-module-name.patch";
+       url = "https://github.com/Martchus/qtutilities/commit/4ab34adf6d8ab95cce2c49bf4ee3478eb9981fae.diff";
+-      hash = "sha256-w4fD73eiDZMy2iZtDykAAdI0GT4/9PptCxbiQPX5ZP4=";
++      hash = "sha256-Sk1ecwlQ69jtEO1rU3oUD9qK2YQ/rPCKzpUg7iROrsk=";
+     })
+   ];
+ 
