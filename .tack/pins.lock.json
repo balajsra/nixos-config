@@ -215,45 +215,45 @@
     "type": "github",
     "owner": "duxlabs-dev",
     "repo": "dux-files",
-    "rev": "bc76c60ffb64d74d1a125a2dbd43faedc472917c",
-    "narHash": "sha256-suQwtuDtbSCCQu9M8if9W16Lq03SsrNrvqIFZf8vHH8=",
-    "lastModified": 1797534667,
+    "rev": "0e890cf117fd5ab823d6fc5ab5e68c486696cd78",
+    "narHash": "sha256-dRmPyGPQGH/+nrQ0rhLptxHkCqTD/iwBCt8If+SdSLI=",
+    "lastModified": 1797623726,
     "public": true,
-    "tag": "v2.2.0",
-    "version": "2.2.0"
+    "tag": "v2.2.1",
+    "version": "2.2.1"
   },
   "dux-greeter": {
     "type": "github",
     "owner": "duxlabs-dev",
     "repo": "dux-greeter",
-    "rev": "63c93bb9148534ec6d99738374c5fad318ecaca9",
-    "narHash": "sha256-4lI3sBcFJ8l2q1mIKyHadlumZuAmwpSbg1RlOr4hcMw=",
-    "lastModified": 1797534669,
+    "rev": "277dc5f5f8c76681e2ff7c2a1e6829b8dd374c02",
+    "narHash": "sha256-n4c40nwzLX4msKqF2Z0JLbU9EunBJPYk7ByylSQ9nf0=",
+    "lastModified": 1797623661,
     "public": true,
-    "tag": "v2.2.0",
-    "version": "2.2.0"
+    "tag": "v2.2.1",
+    "version": "2.2.1"
   },
   "dux-search": {
     "type": "github",
     "owner": "duxlabs-dev",
     "repo": "dux-search",
-    "rev": "95019ada2fe13977b53ff41078a941b722369c54",
-    "narHash": "sha256-T5lT4oU2JyAGzxCL1VsHUql5kA5u4QCR2gGGRxacIfQ=",
-    "lastModified": 1797534668,
+    "rev": "5fe0dc9496fde1e1f59dffe9f57b0661e893a8cb",
+    "narHash": "sha256-ArFmwc9zkU9XXVNuNIlnuUolahhMDUIhG0/sSJ//m/E=",
+    "lastModified": 1797623667,
     "public": true,
-    "tag": "v2.2.0",
-    "version": "2.2.0"
+    "tag": "v2.2.1",
+    "version": "2.2.1"
   },
   "dux-shell": {
     "type": "github",
     "owner": "duxlabs-dev",
     "repo": "dux-shell",
-    "rev": "83d492c64041e891cecec09d661da70e71d00f93",
-    "narHash": "sha256-vHWpgtvhaxzwcLhjJ9/ZbW0zItfP4W5VfXVxheklPmw=",
-    "lastModified": 1797534298,
+    "rev": "52f8e6d44ec9b71078787df55e31fa548709e003",
+    "narHash": "sha256-fZ/ghRDW7DhYP9y4jI8hvlNP8E4q0AAnp2XG+VDycrc=",
+    "lastModified": 1797622960,
     "public": true,
-    "tag": "v2.2.0",
-    "version": "2.2.0"
+    "tag": "v2.2.1",
+    "version": "2.2.1"
   },
   "eza-themes": {
     "type": "github",
@@ -292,9 +292,9 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "home-manager",
-    "rev": "e101d9a9c6366e12006d2e540d8491b6396fe568",
-    "narHash": "sha256-thQ5ByiHf5zinfMJowaRq2KdJ9BIi/bqYUQ6l2/ZwkY=",
-    "lastModified": 1797414674,
+    "rev": "6249d08823f93dc35cb6fdfaeab58acce9de216a",
+    "narHash": "sha256-c9rrvbLgGgexQwot/5DPVymKy+qTZk0YuGo+g38OV9I=",
+    "lastModified": 1797631142,
     "public": true
   },
   "hytale-launcher": {
@@ -318,20 +318,20 @@
     "type": "github",
     "owner": "mangowm",
     "repo": "mango",
-    "rev": "4db4d714e1cdf0f6e1dbe5852b7ce045c9fceb9d",
-    "narHash": "sha256-65iNidFjwpyxrh/kAY8yjySWYyVX55TDijlL27MXCCc=",
-    "lastModified": 1797504071,
+    "rev": "dbd56f0d0026424762b98dd74319a88146303de7",
+    "narHash": "sha256-BqTdhyN9axwqMTAuNz+Ko+9FgAqmgYsz3LVyeq9rMwE=",
+    "lastModified": 1797650438,
     "public": true,
-    "tag": "0.19.17",
-    "version": "0.19.17"
+    "tag": "0.19.18",
+    "version": "0.19.18"
   },
   "multiverse": {
     "type": "github",
     "owner": "fzakaria",
     "repo": "nixpkgs-multiverse",
-    "rev": "ba495876dd0686645ed172d62408bb05faedd25c",
-    "narHash": "sha256-mTWWafahonjjNDwCplWaGFwom2ArEvsf6ygS6ypK5Xg=",
-    "lastModified": 1797544251,
+    "rev": "c4e1d3b439c0247b6186ed961d51584dec6b0901",
+    "narHash": "sha256-q1Yx3R9xo3svXVWRHT+UQKqvs3puKufzL1BCDcYUO5I=",
+    "lastModified": 1797676195,
     "public": true
   },
   "nixpkgs": {
@@ -354,7 +354,7 @@
   "subtitleedit": {
     "type": "fixed",
     "url": "https://github.com/SubtitleEdit/subtitleedit/releases/latest/download/SubtitleEdit-Linux-x64.tar.gz",
-    "sha256": "sha256-5B7WzIs9iyymn9xtVzMgkA8FVaHqXSdn1uzEc1OWdUg=",
+    "sha256": "sha256-TnRMPAV/IrzhPyYhQGrNs/oo+kFMZTsSOMahEnn5uTc=",
     "unpack": "file"
   },
   "tack": {
@@ -370,9 +370,9 @@
     "type": "github",
     "owner": "youwen5",
     "repo": "zen-browser-flake",
-    "rev": "a2f628a11f83d9d05c90164a52470e558a826d69",
-    "narHash": "sha256-HIxUyCc/aEilaJenbbC5263uWJMcz1nsQJKFi2VQD0E=",
-    "lastModified": 1796929933,
+    "rev": "ef9e2b999386949a60c8d3835a5172f88c762b48",
+    "narHash": "sha256-uxZV786TunYnnnYRmXQWGQpddVszD+FitmGr0982bCw=",
+    "lastModified": 1797673889,
     "public": true
   }
 }
