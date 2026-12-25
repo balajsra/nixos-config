@@ -318,20 +318,20 @@
     "type": "github",
     "owner": "mangowm",
     "repo": "mango",
-    "rev": "ed0086e2d462dbb246a7c8804e7c55dbaf516144",
-    "narHash": "sha256-Xbeg/HmY3GVfCH63cfySX6qmfoXMCKESu2BpFIvPOvI=",
-    "lastModified": 1798110970,
+    "rev": "726a407768458af50c4f9c7e0c546375ac0574f0",
+    "narHash": "sha256-9jrjoAAR0qNKWTUwBXi9e7+XfRf5Myp0zChMDk5tzvU=",
+    "lastModified": 1798208778,
     "public": true,
-    "tag": "0.19.21",
-    "version": "0.19.21"
+    "tag": "0.19.22",
+    "version": "0.19.22"
   },
   "multiverse": {
     "type": "github",
     "owner": "fzakaria",
     "repo": "nixpkgs-multiverse",
-    "rev": "d7614020561d6561d8cd9b9f68b291c691ec2b1f",
-    "narHash": "sha256-la+1B/HiHMA+yNhhK35K85AiSyksEdRgq5ivdDsgcMY=",
-    "lastModified": 1798118485,
+    "rev": "76f03672978c3c72a999beccdb9eec58f193b871",
+    "narHash": "sha256-8UYHLDzfqVEJOHIabhyc3uogPWJyYJRstM+731gp9eo=",
+    "lastModified": 1798223732,
     "public": true
   },
   "nixpkgs": {
